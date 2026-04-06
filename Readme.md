@@ -32,14 +32,6 @@ Este projeto consiste em uma estação meteorológica inteligente utilizando um 
 | **VCC**           | 3.3V / 5V     |
 | **GND**           | GND           |
 
-## 💻 Tecnologias do Ecossistema
-
-Embora o firmware seja em **C++/Arduino**, este projeto faz parte de um ecossistema que utiliza:
-
-- **Backend**: Java com Spring Boot (API de telemetria)
-- **Frontend**: React (Dashboard de visualização)
-- **Mobile**: React Native (Monitoramento via smartphone)
-
 ## 🔧 Como rodar o projeto
 
 1.  Instale a **Arduino IDE** ou use o **VS Code com PlatformIO**.
