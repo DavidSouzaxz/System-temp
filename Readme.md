@@ -48,7 +48,7 @@ Embora o firmware seja em **C++/Arduino**, este projeto faz parte de um ecossist
     - `LiquidCrystal I2C`
 3.  Clone este repositório:
     ```bash
-    git clone https://github.com/davidsouzaxz/nome-do-repositorio.git
+    git clone https://github.com/davidsouzaxz/System-temp.git
     ```
 4.  No código, ajuste as credenciais do WiFi (se não estiver usando o Wokwi):
     ```cpp
